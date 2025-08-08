@@ -1,0 +1,29 @@
+# Node modules - should be installed fresh in image
+node_modules/
+
+# Logs
+*.log
+logs/
+
+*.png
+
+# Git
+.git
+.gitignore
+
+# OS/System files
+.DS_Store
+
+# Dockerignore itself
+.dockerignore
+
+# Env files (don't copy secrets into image)
+.env
+
+# IDEs/Editors
+.vscode/
+.idea/
+
+# Tests and documentation (optional)
+test/
+*.md
