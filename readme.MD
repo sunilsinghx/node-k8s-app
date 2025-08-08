@@ -29,7 +29,6 @@ eval $(minikube docker-env)
 
 ### 3. Build Docker image inside Minikube
 ```bash
-eval $(minikube docker-env)
 docker build -t node-k8s-app:v2 .
 ```
 
